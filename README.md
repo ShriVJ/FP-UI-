@@ -166,10 +166,16 @@ Launch the interactive command-line interface:
   python main.py
 ```
 
+Or launch the new graphical UI:
+  ```bash
+  python app.py
+```
+
 ### Workflow Options:
 - Train Model: Fits the Gaussian Process on the loaded data.
 - Virtual Lab (Predict from File): Supply a .cif or POSCAR file. The model predicts the property and estimates uncertainty based on how different your structure is from the training data.
 - Alloy Heuristic: Enter a formula (e.g., Fe70Ni30) and prototype (FCC/BCC). The system generates a randomized supercell to approximate the disordered solid solution
+- Material Search: Type a known pure metal or compound formula and predict its elastic properties from the built-in dataset.
 
 ## 7. License
 MIT License

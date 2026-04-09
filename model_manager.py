@@ -60,7 +60,7 @@ class TaMLModel:
 
         k_noise = WhiteKernel(
             noise_level=self.noise_level,
-            noise_level_bounds=(1e-10, 1e0)
+            noise_level_bounds=(1e-3, 1e0)
         )
 
         return k_const * k_main + k_noise

@@ -1,5 +1,15 @@
+# Data Handling & Math
 numpy
 pandas
 scikit-learn
+
+# Materials Science Engines
 pymatgen
 matminer
+
+# Cloud Database Access
+mp-api
+
+# Coordination & Config
+hydra-core
+omegaconf
